@@ -69,6 +69,6 @@ When a change affects blueprint or component compatibility, test only against a 
 
 Do not commit, push, preview, deploy, or mutate an external system without explicit authority.
 
-The repository intentionally has no license file and makes no open-source license claim.
+The project uses the [Apache License 2.0](LICENSE).
 
 The `preview` stack is deployed by the main pipeline. The `prod` stack is initialized with zero resources. Do not run `pulumi preview` or `pulumi up` without explicit target-specific authority.

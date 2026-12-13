@@ -22,4 +22,6 @@ Deployment neither restarts Home Assistant nor creates the integration config en
 
 Start with the [documentation index](docs/README.md) for current behavior, validation evidence, deployment status, and remaining gates.
 
-The repository intentionally has no license file and makes no open-source license claim.
+## License
+
+The project uses the [Apache License 2.0](LICENSE).

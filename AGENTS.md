@@ -19,7 +19,7 @@
 - Every entity read must use a fresh Assist exposure lookup and fail closed unless `conversation` is explicitly `true`.
 - The public runtime has create/edit/query/execute, dynamic smarthome:// resources, and five MCP Skills. Authoring uses existing native APIs under a single-writer assumption; revision and absence checks are best-effort, not atomic. Private adapter names are not public aliases. Never retry an unknown mutation outcome. See docs/home-assistant/spec/resource-first.md.
 - Local implementation and tests do not establish live Home Assistant compatibility, component deployment, installation, or external-operation evidence.
-- The repository is intentionally unlicensed; do not add a license or claim an open-source license.
+- Preserve the [Apache License 2.0](LICENSE) and any third-party notices.
 - Keep the Waltr `mcp` dependency on a reviewed release tag with its exact Git SHA in `Cargo.lock`.
 - Deployment declarations exist; do not claim live validation without recorded evidence.
 - Use Rust 1.96 or the documented container fallback for Rust commands.
